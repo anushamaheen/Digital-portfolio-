@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>My digital portfolio </title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Digital Portfolio</title>
+
+  <!-- Google Fonts -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+
+    body { font-family:'lato', sans-serif; line-height:1.6; background:#fafafa; color:#333; transition: background 0.5s, color 0.5s; }
+
+    header { background:#4CAF50; color:white; text-align:center; padding:40px; }
+
+    header h1 { font-family:'Lobster', cursive; font-size:3rem; animation: fadeInDown 1s ease; }
+
+    .typing { font-size:1.3rem; font-weight:300; border-right:3px solid white; display:inline-block; white-space:nowrap; overflow:hidden; }
+
+    nav { display:flex; justify-content:center; background:#333; position:relative; }
+
+    nav a { color:white; padding:15px; text-decoration:none; font-weight:600; transition:0.3s; }
+
+    nav a:hover { background:#4CAF50; border-radius:5px; }
+
+    #darkModeToggle {
+
+      position:absolute; right:15px; top:10px;
+
+      background:#4CAF50; border:none; color:white;
+
+      padding:8px 12px; border-radius:5px; cursor:pointer;
+
+      font-size:14px; font-weight:600; transition:0.3s;
+
+    }
+
+    #darkModeToggle:hover { background:#45a049; }
+
+    section { padding:50px; max-width:1000px; margin:auto; opacity:0; transform:translateY(50px); transition: all 1s ease; }
+
+    section.show { opacity:1; transform:translateY(0); }
+
+    h2 { color:#333; margin-bottom:15px; font-size:2rem; font-weight:600; }
+
+    .card { background:#f4f4f4; padding:20px; margin:15px 0; border-radius:10px; transition: transform 0.3s; }
+
+    .card:hover { transform:scale(1.02); }
+
+    footer { text-align:center; background:#222; color:white; padding:20px; font-size:0.9rem; }
+
+    .skills { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:20px; }
+
+    .skill { background:#4CAF50; color:white; padding:15px; border-radius:8px; text-align:center; font-weight:600; }
+
+    .projects { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:20px; }
+
+    .project img { width:100%; border-radius:8px; }
+
+    form { display:flex; flex-direction:column; max-width:400px; margin:auto; }
+
+    input, textarea { margin:10px 0; padding:10px; border:1px solid #ccc; border-radius:5px; font-family:'Poppins', sans-serif; }
+
+    button { background:#4CAF50; color:white; border:none; padding:12px; cursor:pointer; border-radius:5px; font-size:1rem; font-weight:600; }
+
+    button:hover { background:#45a049; }
+
+    /* Dark Mode */
+
+    body.dark { background:#121212; color:#eee; }
+
+    body.dark header { background:#222; }
+
+    body.dark nav { background:#111; }
+
+    body.dark nav a { color:#eee; }
+
+    body.dark nav a:hover { background:#4CAF50; }
+
+    body.dark .card { background:#1e1e1e; color:#eee; }
+
+    body.dark footer { background:#111; }
+
+    body.dark .skill { background:#333; }
+
+    @keyframes fadeInDown {
+
+      from { opacity:0; transform:translateY(-30px); }
+
+      to { opacity:1; transform:translateY(0); }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <h1>Anusha Maheen</h1>
+
+    <p class="typing" id="typing"></p>
+
+  </header>
+
+  <!-- Navbar -->
+
+  <nav>
+
+    <a href="#about">About</a>
+
+    <a href="#skills">Skills</a>
+
+    <a href="#projects">Projects</a>
+
+    <a href="#contact">Contact</a>
+
+    <button id="darkModeToggle">🌙 Dark Mode</button>
+
+  </nav>
+
+  <!-- About -->
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>Hello! I’m Anusha, passionate about coding and design. I love building creative web projects and learning new technologies.
+      "I specialize in html,css and java script and i also have experience with python,c++."
+    I love turning ideas into real projects.i have made several projects.i enjoy collaborating with others,solving problem and paying attenion to detail my work.
+    feel free to explore my projects below and contact me to connect</p>
+
+  </section>
+
+  <!-- Skills -->
+
+  <section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills">
+
+      <div class="skill">HTML</div>
+
+      <div class="skill">CSS</div>
+
+      <div class="skill">JavaScript</div>
+
+      <div class="skill">Python</div>
+
+      <div class="skill">C++</div>
+      <div class="skill">C</div>
+
+    </div>
+
+  </section>
+
+  <!-- Projects -->
+
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+      <div class="card project">
+
+        <img src="https://via.placeholder.com/300" alt="Project 1">
+
+        <h3>Project One</h3>
+
+        <p>A simple website design using HTML and CSS.</p>
+
+      </div>
+
+      <div class="card project">
+
+        <img src="https://via.placeholder.com/300" alt="Project 2">
+
+        <h3>Project Two</h3>
+
+        <p>Table creation by using html and css.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <textarea id="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+    <p id="formMessage" style="color:green; text-align:center; margin-top:10px;"></p>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2025 Anusha Maheen | All Rights Reserved</p>
+
+  </footer>
+
+  <script>
+
+    // Contact form
+
+    const form = document.getElementById("contactForm");
+
+    const msg = document.getElementById("formMessage");
+
+    form.addEventListener("submit", e => {
+
+      e.preventDefault();
+
+      msg.textContent = "✅ Thank you! Your message has been sent.";
+
+      form.reset();
+
+    });
+
+    // Scroll animation
+
+    const sections = document.querySelectorAll("section");
+
+    function showSections() {
+
+      const triggerBottom = window.innerHeight * 0.8;
+
+      sections.forEach(sec => {
+
+        const top = sec.getBoundingClientRect().top;
+
+        if(top < triggerBottom) sec.classList.add("show");
+
+      });
+
+    }
+
+    window.addEventListener("scroll", showSections);
+
+    window.addEventListener("load", showSections);
+
+    // Dark Mode Toggle
+
+    const toggleBtn = document.getElementById("darkModeToggle");
+
+    toggleBtn.addEventListener("click", () => {
+
+      document.body.classList.toggle("dark");
+
+      toggleBtn.textContent = document.body.classList.contains("dark")
+
+        ? "☀️ Light Mode" : "🌙 Dark Mode";
+
+    });
+
+    // Typing animation (multi-phrase)
+
+    const phrases = ["Aspiring Web Developer", "Creative Designer", "Student & Learner"];
+
+    const typingElement = document.getElementById("typing");
+
+    let i = 0, j = 0, isDeleting = false, speed = 100;
+
+    function type() {
+
+      let currentPhrase = phrases[i];
+
+      typingElement.textContent = isDeleting 
+
+        ? currentPhrase.substring(0, j--) 
+
+        : currentPhrase.substring(0, j++);
+
+      if(!isDeleting && j === currentPhrase.length + 1) { isDeleting = true; speed = 50; }
+
+      else if(isDeleting && j === 0) { isDeleting = false; i = (i+1) % phrases.length; speed = 100; }
+
+      setTimeout(type, speed);
+
+    }
+
+    type();
+
+  </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
